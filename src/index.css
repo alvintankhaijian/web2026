@@ -39,17 +39,36 @@ html.light-mode {
 }
 
 /*
- * Theme override layer: remap the dark-theme utility classes when
- * html.light-mode is active, so every page shares one adaptive palette
- * without touching component markup. Brand accents (gold/crimson) stay.
+ * Theme override layers: the components were styled with an alternating
+ * dark/light section palette. To give every page one uniform colour, the
+ * dark theme remaps the "light section" utilities to navy surfaces, and
+ * light mode remaps everything to light surfaces. Brand accents stay.
  */
+
+/* ---------- DARK (default): uniform navy across all sections ---------- */
+html:not(.light-mode) {
+  .bg-off-white { background-color: #0b1033 !important; }
+  .bg-white { background-color: #1c2560 !important; }
+  .text-navy { color: #f5f6fa !important; }
+  .text-navy\/60, .text-navy\/70, .text-navy\/80, .text-navy\/85 { color: #c9cde4 !important; }
+  .text-crimson { color: #ff8291 !important; }
+  .border-navy\/10, .border-navy\/15, .border-navy\/30 { border-color: rgba(255, 255, 255, 0.14) !important; }
+  .border-navy-700 { border-color: rgba(255, 255, 255, 0.2) !important; }
+  .songket-pattern-light {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 L44 24 L24 44 L4 24 Z' fill='none' stroke='%23F5C400' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='24' cy='24' r='2.5' fill='%23F5C400' fill-opacity='0.18'/%3E%3C/svg%3E");
+  }
+  .from-navy { --tw-gradient-from: #131a4a; }
+  .to-navy-700 { --tw-gradient-to: #0b1033; }
+}
+
+/* ---------- LIGHT: uniform off-white across all sections ---------- */
 html.light-mode {
   /* Surfaces */
   .bg-navy { background-color: #f5f6fa !important; }
   .bg-navy\/80, .bg-navy\/90, .bg-navy\/95, .bg-navy\/60 { background-color: rgba(245, 246, 250, 0.92) !important; }
   .bg-navy-800, .bg-navy-800\/60, .bg-navy-800\/70 { background-color: #ffffff !important; }
   .bg-navy-700 { background-color: #e8ebf5 !important; }
-  .bg-off-white { background-color: #0b1033 !important; }
+  .bg-off-white { background-color: #ffffff !important; }
   .bg-white { background-color: #ffffff !important; }
   .bg-white\/5, .bg-white\/10 { background-color: rgba(11, 16, 51, 0.06) !important; }
 
@@ -67,10 +86,7 @@ html.light-mode {
   .border-navy-700 { border-color: rgba(11, 16, 51, 0.3) !important; }
   .border-navy-800 { border-color: #e8ebf5 !important; }
 
-  /* Patterns & decorations */
-  .songket-pattern-light { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 L44 24 L24 44 L4 24 Z' fill='none' stroke='%230B1033' stroke-opacity='0.07' stroke-width='1'/%3E%3Ccircle cx='24' cy='24' r='2.5' fill='%230B1033' fill-opacity='0.09'/%3E%3C/svg%3E"); }
-
-  /* Gradient cards that pair navy with text need flipping too */
+  /* Gradient cards that pair navy with text flip to light surfaces */
   .from-navy { --tw-gradient-from: #ffffff; }
   .to-navy-700 { --tw-gradient-to: #e8ebf5; }
 }
