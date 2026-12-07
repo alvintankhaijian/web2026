@@ -1,0 +1,93 @@
+import { useEffect, useState } from 'react'
+import { Menu, X } from 'lucide-react'
+import { WauLogo } from '../ui/WauLogo'
+
+const NAV_LINKS = [
+  { label: 'About', href: '#about' },
+  { label: 'History', href: '#history' },
+  { label: 'Vision & Mission', href: '#vision-mission' },
+  { label: 'Committee', href: '#committee' },
+  { label: 'Festival', href: '#festival' },
+  { label: 'Tickets', href: '#tickets' },
+  { label: 'Get Involved', href: '#get-involved' },
+]
+
+export function Navbar() {
+  const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  return (
+    <header
+      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
+        scrolled ? 'border-b border-white/10 bg-navy/90 backdrop-blur-md' : 'bg-transparent'
+      }`}
+    >
+      <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6" aria-label="Main navigation">
+        <a href="#top" className="flex items-center gap-2.5">
+          <WauLogo className="h-9 w-9" />
+          <span className="font-display text-lg font-extrabold tracking-tight text-off-white">
+            Rantau <span className="text-gold">UK</span>
+          </span>
+        </a>
+
+        <div className="hidden items-center gap-1 lg:flex">
+          {NAV_LINKS.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="rounded-full px-3.5 py-2 text-sm font-medium text-mist transition hover:bg-white/10 hover:text-off-white"
+            >
+              {link.label}
+            </a>
+          ))}
+          <a
+            href="#tickets"
+            className="ml-2 rounded-full bg-gold px-5 py-2 text-sm font-bold text-navy transition hover:bg-gold-soft"
+          >
+            Get tickets
+          </a>
+        </div>
+
+        <button
+          className="rounded-lg p-2 text-off-white lg:hidden"
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          aria-label={open ? 'Close menu' : 'Open menu'}
+        >
+          {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+        </button>
+      </nav>
+
+      {open && (
+        <div className="border-t border-white/10 bg-navy/95 backdrop-blur-md lg:hidden">
+          <div className="space-y-1 px-4 py-4">
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="block rounded-lg px-3 py-2.5 text-base font-medium text-mist transition hover:bg-white/10 hover:text-off-white"
+              >
+                {link.label}
+              </a>
+            ))}
+            <a
+              href="#tickets"
+              onClick={() => setOpen(false)}
+              className="mt-2 block rounded-full bg-gold px-5 py-3 text-center text-sm font-bold text-navy"
+            >
+              Get tickets
+            </a>
+          </div>
+        </div>
+      )}
+    </header>
+  )
+}
