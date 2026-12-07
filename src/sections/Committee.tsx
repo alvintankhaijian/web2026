@@ -78,7 +78,7 @@ export function Committee() {
                       <p className="mt-1.5 text-sm italic leading-relaxed text-off-white">“{member.quote}”</p>
                     </div>
                   ) : (
-                    <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-gold/70 group-hover:text-gold">
+                    <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-gold group-hover:text-gold-soft">
                       Tap for their quote →
                     </p>
                   )}

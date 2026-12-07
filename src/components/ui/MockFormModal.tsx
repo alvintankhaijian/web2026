@@ -79,24 +79,29 @@ export function MockFormModal({ open, onClose, title, fields, submitLabel, succe
               setSubmitted(true)
             }}
           >
-            {fields.map((field) => (
-              <label key={field.label} className="block">
-                <span className="mb-1.5 block text-sm font-medium text-mist">{field.label}</span>
-                {field.type === 'textarea' ? (
-                  <textarea
-                    required
-                    rows={3}
-                    className="w-full rounded-lg border border-navy-700 bg-navy px-3 py-2.5 text-off-white placeholder:text-mist/50 focus:border-gold focus:outline-none"
-                  />
-                ) : (
-                  <input
-                    type={field.type ?? 'text'}
-                    required
-                    className="w-full rounded-lg border border-navy-700 bg-navy px-3 py-2.5 text-off-white placeholder:text-mist/50 focus:border-gold focus:outline-none"
-                  />
-                )}
-              </label>
-            ))}
+            {fields.map((field, idx) => {
+              const autoComplete =
+                field.type === 'email' ? 'email' : idx === 0 ? 'name' : 'off'
+              return (
+                <label key={field.label} className="block">
+                  <span className="mb-1.5 block text-sm font-medium text-mist">{field.label}</span>
+                  {field.type === 'textarea' ? (
+                    <textarea
+                      required
+                      rows={3}
+                      className="w-full rounded-lg border border-navy-700 bg-navy px-3 py-2.5 text-off-white placeholder:text-mist/50 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/40"
+                    />
+                  ) : (
+                    <input
+                      type={field.type ?? 'text'}
+                      required
+                      autoComplete={autoComplete}
+                      className="w-full rounded-lg border border-navy-700 bg-navy px-3 py-2.5 text-off-white placeholder:text-mist/50 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/40"
+                    />
+                  )}
+                </label>
+              )
+            })}
             <button
               type="submit"
               className="w-full rounded-full bg-gold py-3 text-sm font-bold text-navy transition hover:bg-gold-soft"
