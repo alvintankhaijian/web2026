@@ -1,11 +1,2 @@
-# OS junk
-Thumbs.db
-.DS_Store
-
-# Editor
-.vscode/
-.idea/
-
-# Misc
-*.log
 node_modules/
+dist/
