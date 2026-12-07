@@ -3,13 +3,13 @@ import { Menu, X } from 'lucide-react'
 import { WauLogo } from '../ui/WauLogo'
 
 const NAV_LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'History', href: '#history' },
-  { label: 'Vision & Mission', href: '#vision-mission' },
-  { label: 'Committee', href: '#committee' },
-  { label: 'Festival', href: '#festival' },
-  { label: 'Tickets', href: '#tickets' },
-  { label: 'Get Involved', href: '#get-involved' },
+  { label: 'About', href: '#/about' },
+  { label: 'History', href: '#/history' },
+  { label: 'Vision & Mission', href: '#/vision-mission' },
+  { label: 'Committee', href: '#/committee' },
+  { label: 'Festival', href: '#/festival' },
+  { label: 'Tickets', href: '#/tickets' },
+  { label: 'Get Involved', href: '#/get-involved' },
 ]
 
 export function Navbar() {
@@ -30,7 +30,7 @@ export function Navbar() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6" aria-label="Main navigation">
-        <a href="#top" className="flex items-center gap-2.5">
+        <a href="#/" className="flex items-center gap-2.5">
           <WauLogo className="h-9 w-9" />
           <span className="font-display text-lg font-extrabold tracking-tight text-off-white">
             Rantau <span className="text-gold">UK</span>
@@ -48,7 +48,7 @@ export function Navbar() {
             </a>
           ))}
           <a
-            href="#tickets"
+            href="#/tickets"
             className="ml-2 rounded-full bg-gold px-5 py-2 text-sm font-bold text-navy transition hover:bg-gold-soft"
           >
             Get tickets
@@ -79,7 +79,7 @@ export function Navbar() {
               </a>
             ))}
             <a
-              href="#tickets"
+              href="#/tickets"
               onClick={() => setOpen(false)}
               className="mt-2 block rounded-full bg-gold px-5 py-3 text-center text-sm font-bold text-navy"
             >

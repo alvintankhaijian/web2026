@@ -1,42 +1,51 @@
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { Navbar } from './components/layout/Navbar'
 import { Footer } from './components/layout/Footer'
-import { Hero } from './sections/Hero'
-import { About } from './sections/About'
-import { History } from './sections/History'
-import { VisionMission } from './sections/VisionMission'
-import { Committee } from './sections/Committee'
-import { Festival } from './sections/Festival'
-import { Programme } from './sections/Programme'
-import { Venue } from './sections/Venue'
-import { Tickets } from './sections/Tickets'
-import { GetInvolved } from './sections/GetInvolved'
-import { JoinSection } from './sections/JoinSection'
+import HomePage from './pages/HomePage'
+import AboutPage from './pages/AboutPage'
+import HistoryPage from './pages/HistoryPage'
+import VisionMissionPage from './pages/VisionMissionPage'
+import CommitteePage from './pages/CommitteePage'
+import FestivalPage from './pages/FestivalPage'
+import TicketsPage from './pages/TicketsPage'
+import GetInvolvedPage from './pages/GetInvolvedPage'
+import { useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+  return null
+}
 
 function App() {
   return (
-    <>
+    <HashRouter>
+      <ScrollToTop />
       <a
-        href="#about"
+        href="#/about"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-gold focus:px-4 focus:py-2 focus:text-navy"
       >
         Skip to content
       </a>
       <Navbar />
       <main>
-        <Hero />
-        <About />
-        <History />
-        <VisionMission />
-        <Committee />
-        <Festival />
-        <Programme />
-        <Venue />
-        <Tickets />
-        <GetInvolved />
-        <JoinSection />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/history" element={<HistoryPage />} />
+          <Route path="/vision-mission" element={<VisionMissionPage />} />
+          <Route path="/committee" element={<CommitteePage />} />
+          <Route path="/festival" element={<FestivalPage />} />
+          <Route path="/tickets" element={<TicketsPage />} />
+          <Route path="/get-involved" element={<GetInvolvedPage />} />
+          <Route path="*" element={<HomePage />} />
+        </Routes>
       </main>
       <Footer />
-    </>
+    </HashRouter>
   )
 }
 

@@ -78,8 +78,8 @@ export function Tickets() {
           <div className="mt-12 flex flex-col items-center justify-center gap-3 sm:flex-row">
             {flagshipEvent.ctas.map((cta, i) => (
               <a
-                key={cta.href}
-                href={cta.href}
+                key={cta.label}
+                href={cta.href === '#tickets' ? '#/tickets' : '#/get-involved'}
                 className={`w-full rounded-full px-7 py-3.5 text-center text-sm font-bold transition sm:w-auto ${
                   i === 0
                     ? 'bg-gold text-navy hover:bg-gold-soft'

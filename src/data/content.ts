@@ -81,5 +81,11 @@ export const optionalExtras = content.optional_extras
 export const contact = content.contact
 export const footer = content.footer
 
-export const heroCtas: Cta[] = [about.hero_cta_primary, about.hero_cta_secondary]
-export const festivalCtas: Cta[] = flagshipEvent.ctas
+export const heroCtas: Cta[] = [
+  { ...about.hero_cta_primary, href: '#/tickets' },
+  { ...about.hero_cta_secondary, href: '#/get-involved' },
+]
+export const festivalCtas: Cta[] = flagshipEvent.ctas.map((cta) => ({
+  ...cta,
+  href: cta.href === '#volunteer' || cta.href === '#stalls' ? '#/get-involved' : '#/tickets',
+}))
