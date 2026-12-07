@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { WauLogo } from '../ui/WauLogo'
+import { ThemeToggle } from '../ui/ThemeToggle'
 
 const NAV_LINKS = [
   { label: 'About', href: '#/about' },
@@ -26,7 +27,7 @@ export function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
-        scrolled ? 'border-b border-white/10 bg-navy/90 backdrop-blur-md' : 'bg-transparent'
+        scrolled ? 'border-b border-white/10 bg-navy/90 backdrop-blur-md light:bg-navy' : 'bg-transparent'
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6" aria-label="Main navigation">
@@ -47,22 +48,26 @@ export function Navbar() {
               {link.label}
             </a>
           ))}
+          <ThemeToggle />
           <a
             href="#/tickets"
-            className="ml-2 rounded-full bg-gold px-5 py-2 text-sm font-bold text-navy transition hover:bg-gold-soft"
+            className="ml-1 rounded-full bg-gold px-5 py-2 text-sm font-bold text-navy transition hover:bg-gold-soft"
           >
             Get tickets
           </a>
         </div>
 
-        <button
-          className="rounded-lg p-2 text-off-white lg:hidden"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          aria-label={open ? 'Close menu' : 'Open menu'}
-        >
-          {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-        </button>
+        <div className="flex items-center gap-1 lg:hidden">
+          <ThemeToggle />
+          <button
+            className="rounded-lg p-2 text-off-white"
+            onClick={() => setOpen(!open)}
+            aria-expanded={open}
+            aria-label={open ? 'Close menu' : 'Open menu'}
+          >
+            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
+        </div>
       </nav>
 
       {open && (
