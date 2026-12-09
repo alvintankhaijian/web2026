@@ -103,7 +103,7 @@ export function Tickets() {
           { label: 'Number of tickets', type: 'text' },
         ]}
         submitLabel="Reserve tickets"
-        successMessage="Terima kasih! Your tickets are reserved (demo only)."
+        successMessage="Terima kasih! Your tickets are reserved (example only)."
       />
     </section>
   )

@@ -62,7 +62,7 @@ export function MockFormModal({ open, onClose, title, fields, submitLabel, succe
             </div>
             <p className="mt-4 text-off-white">{successMessage}</p>
             <p className="mt-2 text-sm text-mist">
-              (Demo only — no information was collected or stored.)
+              (Example only — no information was collected or stored.)
             </p>
             <button
               onClick={onClose}
@@ -109,7 +109,7 @@ export function MockFormModal({ open, onClose, title, fields, submitLabel, succe
               {submitLabel}
             </button>
             <p className="text-center text-xs text-mist/70">
-              Demo form — nothing is sent or stored.
+              This is an example form — nothing is sent or stored.
             </p>
           </form>
         )}

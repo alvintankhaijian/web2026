@@ -18,7 +18,7 @@ export function JoinSection() {
         { label: 'Where do you live in the UK?', type: 'text' as const },
       ],
       submitLabel: 'Join Rantau UK',
-      successMessage: 'Selamat datang! Welcome to Rantau UK (demo only).',
+      successMessage: 'Selamat datang! Welcome to Rantau UK (example only).',
     },
     volunteer: {
       title: 'Volunteer at Festival Rantau',
@@ -28,7 +28,7 @@ export function JoinSection() {
         { label: 'How would you like to help?', type: 'textarea' as const },
       ],
       submitLabel: 'Sign up to volunteer',
-      successMessage: 'Terima kasih! We’ll be in touch (demo only).',
+      successMessage: 'Terima kasih! We’ll be in touch (example only).',
     },
     stall: {
       title: 'Apply for a stall',
@@ -38,7 +38,7 @@ export function JoinSection() {
         { label: 'What would you sell or showcase?', type: 'textarea' as const },
       ],
       submitLabel: 'Apply for a stall',
-      successMessage: 'Application received (demo only). Jumpa di Jalan Makan!',
+      successMessage: 'Application received (example only). Jumpa di Jalan Makan!',
     },
   }
 

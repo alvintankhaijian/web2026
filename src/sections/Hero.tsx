@@ -63,7 +63,7 @@ export function Hero() {
         <div className="max-w-2xl text-center lg:text-left">
           <Reveal>
             <p className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-gold">
-              Demo content — fictional organisation
+              Example content — for illustration only
             </p>
           </Reveal>
           <Reveal delay={100}>

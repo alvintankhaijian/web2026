@@ -2,14 +2,14 @@ import { flagshipEvent } from '../data/content'
 import { Reveal } from '../components/ui/Reveal'
 import { SectionHeading } from '../components/ui/SectionHeading'
 
-/** Illustrated fictional venue map — no real map embed, per the brief. */
+/** Illustrated example venue map — no real map embed, per the brief. */
 function VenueIllustration() {
   return (
     <svg
       viewBox="0 0 640 420"
       className="h-auto w-full"
       role="img"
-      aria-label="Illustrated map of Riverside Fields — a fictional venue"
+      aria-label="Illustrated map of Riverside Fields (example venue)"
     >
       {/* Grass field */}
       <rect width="640" height="420" rx="20" fill="#1c2560" />
@@ -101,14 +101,14 @@ export function Venue() {
         <SectionHeading
           eyebrow="The venue"
           title="Riverside Fields, London"
-          intro="A fictional green space by the river — here's how it all fits together."
+          intro="An example green space by the river — here's how it all fits together."
         />
         <Reveal className="mt-12">
           <div className="mx-auto max-w-3xl overflow-hidden rounded-2xl border border-gold/30 shadow-2xl">
             <VenueIllustration />
           </div>
           <p className="mt-4 text-center text-xs text-mist/70">
-            Illustration only — Riverside Fields is a fictional venue. (Demo content — fictional organisation)
+            Illustration only — Riverside Fields is an example venue.
           </p>
         </Reveal>
         <Reveal delay={100}>

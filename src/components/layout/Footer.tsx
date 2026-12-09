@@ -82,7 +82,7 @@ export function Footer() {
 
         <div className="mt-12 border-t border-white/10 pt-6 text-center text-xs leading-relaxed text-mist/80">
           <p>{footer.text}</p>
-          <p className="mt-2 font-semibold text-gold">Demo content — fictional organisation</p>
+          <p className="mt-2 font-semibold text-gold">Rantau UK (example)</p>
         </div>
       </div>
     </footer>
