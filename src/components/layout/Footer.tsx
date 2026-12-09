@@ -1,5 +1,5 @@
 import { Camera, Mail, MapPin, Phone } from 'lucide-react'
-import { contact, footer } from '../../data/content'
+import { contact } from '../../data/content'
 import { WauLogo } from '../ui/WauLogo'
 
 export function Footer() {
