@@ -14,7 +14,7 @@ The installer places the folder at `C:\Users\Gerrard\.codex\skills\frontend-desi
 
 > Use frontend-design to refine this Rantau UK mockup. Keep all content unchanged. Keep our Malaysian navy and gold identity. Compare desktop and mobile screenshots, and correct the weakest parts.
 
-No additional skill was installed by this mockup task.
+The frontend-design skill is now installed and was used for the second design pass. See DESIGN.md for the direction and review notes.
 
 ## Useful companions
 
