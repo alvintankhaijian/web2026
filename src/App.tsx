@@ -25,13 +25,18 @@ function App() {
     <HashRouter>
       <ScrollToTop />
       <a
-        href="#/about"
+        href="#main-content"
+        onClick={(event) => {
+          event.preventDefault()
+          document.getElementById('main-content')?.focus()
+        }}
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-gold focus:px-4 focus:py-2 focus:text-navy"
       >
         Skip to content
       </a>
       <Navbar />
-      <main>
+      <p className="demo-notice">Demo content — fictional organisation</p>
+      <main id="main-content" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />

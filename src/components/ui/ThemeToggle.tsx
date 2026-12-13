@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 type Theme = 'dark' | 'light'
 
-const STORAGE_KEY = 'rantau-theme'
+const STORAGE_KEY = 'rantau-mock-theme'
 
 /** Applies the theme class to <html> and persists it. */
 function applyTheme(theme: Theme) {
@@ -21,7 +21,7 @@ export function getInitialTheme(): Theme {
   } catch {
     /* ignore */
   }
-  return 'dark'
+  return 'light'
 }
 
 export function ThemeToggle() {

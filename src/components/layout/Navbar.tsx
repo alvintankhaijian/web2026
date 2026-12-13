@@ -30,12 +30,12 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
+      className={`site-header fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         scrolled ? 'border-b border-white/10 bg-navy/90 backdrop-blur-md' : 'bg-transparent'
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6" aria-label="Main navigation">
-        <a href="#/" className="flex items-center gap-2.5">
+        <a href="#/" onClick={() => { setOpen(false); window.scrollTo({ top: 0, behavior: 'instant' }) }} className="flex items-center gap-2.5">
           <WauLogo className="h-9 w-9" />
           <span className="font-display text-lg font-extrabold tracking-tight text-off-white">
             Rantau <span className="text-gold">UK</span>
