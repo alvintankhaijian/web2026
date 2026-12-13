@@ -31,3 +31,16 @@ Mobile: navigation, readable headline and actions, short photographic panel, com
 ## Review against the brief
 
 Preserve the image-led reference and warm paper surfaces, but remove the generic travel-page treatment: coloured italic headline fragments, tracked uppercase micro-labels, arrows on every action, circular decoration, and automatic reveals in every homepage section. Use the existing original wau mark and a single woven colour seam for Malaysian identity. The event is fictional; retain its visible demo label and existing mock forms.
+## Whole-site refinement
+
+Retain the approved pre-luxury tokens and homepage. Give content its own layout rather than repeating decorative cards. All source information stays in content.json.
+
+About: [large introduction] [story | chapter directory] [facts].
+History: [introduction] [year | milestone and explanation] repeated chronologically.
+Vision: [vision | mission] [commitments] [values band].
+Committee: [introduction] [monogram | name, role, hometown, base, bio, expandable quote].
+Festival: [title | date, hours, venue, countdown] [description and past figures] [highlights] [programme tabs] [illustrated venue].
+Tickets: [date and venue] [comparable ticket options] [mock reservation].
+Get involved: [introduction] [actionable opportunities] [community stories].
+
+Use left-aligned body text with readable line lengths, sentence-case labels, a serif page title and Jakarta profile/section headings. Reserve crimson for small accents and gold for primary actions. Reduce unsolicited motion: body content and facts render immediately. Keep keyboard focus visible, dialogs contained, and programme tabs operable with arrow keys. Review all routes in both themes and at mobile/desktop widths.

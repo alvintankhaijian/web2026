@@ -7,7 +7,7 @@ interface SectionHeadingProps {
 
 export function SectionHeading({ eyebrow, title, intro, dark = false }: SectionHeadingProps) {
   return (
-    <div className="mx-auto max-w-3xl text-center">
+    <div className="section-heading mx-auto max-w-3xl text-center">
       <p className={`text-sm font-semibold uppercase tracking-[0.2em] ${dark ? 'text-crimson' : 'text-gold'}`}>
         {eyebrow}
       </p>

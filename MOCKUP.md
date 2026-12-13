@@ -1,3 +1,5 @@
+> Current version: the pre-luxury design is restored and refined across all pages on `design/rantau-all-pages`. See [WHOLE-SITE-MOCKUP.md](./WHOLE-SITE-MOCKUP.md).
+
 # Rantau UK — separate design mockup
 
 This checkout is the isolated `design/rantau-mock` branch. The original `master` checkout and published GitHub Pages site are unchanged. No remote branch has been pushed.

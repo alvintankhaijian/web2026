@@ -1,3 +1,4 @@
+import { PageTrail } from './components/layout/PageTrail'
 import { HashRouter, Routes, Route } from 'react-router-dom'
 import { Navbar } from './components/layout/Navbar'
 import { Footer } from './components/layout/Footer'
@@ -48,6 +49,7 @@ function App() {
           <Route path="/get-involved" element={<GetInvolvedPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
+        <PageTrail />
       </main>
       <Footer />
     </HashRouter>

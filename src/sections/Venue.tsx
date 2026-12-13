@@ -96,8 +96,8 @@ function VenueIllustration() {
 
 export function Venue() {
   return (
-    <section id="venue" className="songket-pattern bg-navy py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+    <section id="venue" className="content-page venue-section">
+      <div className="page-shell">
         <SectionHeading
           eyebrow="The venue"
           title="Riverside Fields, London"
