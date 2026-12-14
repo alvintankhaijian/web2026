@@ -1,5 +1,5 @@
 import { Camera, Mail, MapPin, Phone } from 'lucide-react'
-import { contact } from '../../data/content'
+import { contact, footer } from '../../data/content'
 import { WauLogo } from '../ui/WauLogo'
 
 export function Footer() {
@@ -81,7 +81,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 border-t border-white/10 pt-6 text-center text-xs leading-relaxed text-mist/80">
-          <p>© 2027 Rantau UK — an example organisation created for the WEB '26 hackathon. Example content only.</p>
+          <p>{footer.text}</p>
           <p className="mt-2 font-semibold text-gold">Rantau UK (example)</p>
         </div>
       </div>

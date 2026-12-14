@@ -7,7 +7,7 @@ import { MockFormModal } from '../components/ui/MockFormModal'
 export function About() {
   return <section id="about" className="content-page"><div className="page-shell">
     <PageIntro label="About us" title="What is Rantau UK?" intro={about.summary} />
-    <div className="about-story page-split"><div className="page-prose"><h2>{about.name}</h2><p className="organisation-name">{about.full_name}</p><blockquote>{about.tagline}</blockquote><p>{about.description}</p><aside className="meaning-note"><h3>Did you know?</h3><p>{about.name_meaning}</p></aside><TextLink href="#/history">Read our story</TextLink></div>
+    <div className="about-story page-split"><div className="page-prose"><h2>{about.name}</h2><p className="organisation-name">{about.full_name}</p><p className="organisation-name">{about.full_name_malay}</p><p className="organisation-name">{about.based_in}</p><blockquote>{about.tagline}</blockquote><p>{about.description}</p><aside className="meaning-note"><h3>Did you know?</h3><p>{about.name_meaning}</p></aside><TextLink href="#/history">Read our story</TextLink></div>
       <aside className="chapter-directory"><p className="page-label">Across Britain</p><h2>7 regional chapters</h2><ul>{about.chapters.map(chapter => <li key={chapter}><MapPin size={16} aria-hidden="true" />{chapter}</li>)}</ul></aside></div>
     <Facts items={about.key_facts} />
   </div></section>
@@ -48,7 +48,7 @@ function FestivalClock() {
 export function Festival() {
   const icons = [UtensilsCrossed, Mic2, Wind, MessagesSquare, Sparkles]
   return <section id="festival" className="content-page"><div className="page-shell">
-    <div className="festival-opening"><PageIntro label="Flagship event" title="Festival Rantau 2027" intro={flagshipEvent.tagline} /><aside className="festival-date-card"><p><CalendarDays size={18} aria-hidden="true" />{flagshipEvent.dates.display}</p><p><Clock size={18} aria-hidden="true" />{flagshipEvent.hours}</p><p><MapPin size={18} aria-hidden="true" />{flagshipEvent.venue}</p><small>All times UK (Europe/London)</small><FestivalClock /><a href="#/tickets" className="page-button">Get Festival Rantau tickets<ArrowRight size={18} aria-hidden="true" /></a></aside></div>
+    <div className="festival-opening"><PageIntro label={`Flagship event · ${flagshipEvent.edition}`} title="Festival Rantau 2027" intro={flagshipEvent.tagline} /><aside className="festival-date-card"><p><CalendarDays size={18} aria-hidden="true" />{flagshipEvent.dates.display}</p><p><Clock size={18} aria-hidden="true" />{flagshipEvent.hours}</p><p><MapPin size={18} aria-hidden="true" />{flagshipEvent.venue}</p><small>All times UK (Europe/London)</small><FestivalClock /><a href="#/tickets" className="page-button">Get Festival Rantau tickets<ArrowRight size={18} aria-hidden="true" /></a></aside></div>
     <p className="festival-description">{flagshipEvent.description}</p><Facts items={flagshipEvent.last_year} />
     <div className="page-subsection"><h2>Festival highlights</h2><div className="festival-highlight-list">{flagshipEvent.highlights.map((item,i)=>{const Icon=icons[i%icons.length];return <article key={item.title}><Icon size={27} strokeWidth={1.5} aria-hidden="true" /><h3>{item.title}</h3><p>{item.body}</p></article>})}</div></div>
   </div></section>
