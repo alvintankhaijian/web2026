@@ -1,0 +1,1 @@
+import{t as e}from"./ContentPages-CdfKvky0.js";import{m as t}from"./index-BFvNgSAa.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as default};

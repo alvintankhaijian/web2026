@@ -1,7 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="light-mode">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      try { document.documentElement.classList.toggle('light-mode', localStorage.getItem('rantau-mock-theme') !== 'dark') } catch {}
+    </script>
     <link rel="icon" type="image/svg+xml" href="/web2026/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
@@ -15,15 +18,12 @@
       content="Far from home, close at heart. Connecting Malaysians across Britain since 1998. (example content)"
     />
     <meta property="og:type" content="website" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="/web2026/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/web2026/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" type="image/avif" href="/web2026/images/kuala-lumpur-768.avif" imagesrcset="/web2026/images/kuala-lumpur-480.avif 480w, /web2026/images/kuala-lumpur-768.avif 768w, /web2026/images/kuala-lumpur-1440.avif 1440w" imagesizes="(max-width: 700px) calc(100vw - 24px), 44vw" fetchpriority="high" />
     <title>Rantau UK — Malaysian Diaspora Network UK</title>
-    <script type="module" crossorigin src="/web2026/assets/index-_lkM522o.js"></script>
-    <link rel="stylesheet" crossorigin href="/web2026/assets/index-CdaadBfj.css">
+    <script type="module" crossorigin src="/web2026/assets/index-BFvNgSAa.js"></script>
+    <link rel="stylesheet" crossorigin href="/web2026/assets/index-CBp_r_HF.css">
   </head>
   <body>
     <div id="root"></div>
