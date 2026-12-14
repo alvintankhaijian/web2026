@@ -1,0 +1,3 @@
+Skyline image: https://images.unsplash.com/photo-1596422846543-75c6fc197f07
+Source: Unsplash; locally hosted responsive AVIF/WebP derivatives.
+License information: https://unsplash.com/license

@@ -52,5 +52,5 @@ export function AnimatedNumber({ value }: { value: string }) {
     }
   }, [value])
 
-  return <span ref={ref} aria-label={value} className="animated-number"><span aria-hidden="true">{display}</span></span>
+  return <span ref={ref} className="animated-number"><span className="sr-only">{value}</span><span aria-hidden="true">{display}</span></span>
 }

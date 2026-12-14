@@ -3,14 +3,14 @@ import { HashRouter, Routes, Route } from 'react-router-dom'
 import { Navbar } from './components/layout/Navbar'
 import { Footer } from './components/layout/Footer'
 import HomePage from './pages/HomePage'
-import AboutPage from './pages/AboutPage'
-import HistoryPage from './pages/HistoryPage'
-import VisionMissionPage from './pages/VisionMissionPage'
-import CommitteePage from './pages/CommitteePage'
-import FestivalPage from './pages/FestivalPage'
-import TicketsPage from './pages/TicketsPage'
-import GetInvolvedPage from './pages/GetInvolvedPage'
-import { useEffect } from 'react'
+const AboutPage = lazy(() => import('./pages/AboutPage'))
+const HistoryPage = lazy(() => import('./pages/HistoryPage'))
+const VisionMissionPage = lazy(() => import('./pages/VisionMissionPage'))
+const CommitteePage = lazy(() => import('./pages/CommitteePage'))
+const FestivalPage = lazy(() => import('./pages/FestivalPage'))
+const TicketsPage = lazy(() => import('./pages/TicketsPage'))
+const GetInvolvedPage = lazy(() => import('./pages/GetInvolvedPage'))
+import { lazy, Suspense, useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
 function ScrollToTop() {
@@ -38,6 +38,7 @@ function App() {
       <Navbar />
       <p className="demo-notice">Demo content — fictional organisation</p>
       <main id="main-content" tabIndex={-1}>
+        <Suspense fallback={<div className="route-loading" role="status">Loading page…</div>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
@@ -49,6 +50,7 @@ function App() {
           <Route path="/get-involved" element={<GetInvolvedPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
+        </Suspense>
         <PageTrail />
       </main>
       <Footer />

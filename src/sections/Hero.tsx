@@ -2,6 +2,9 @@ import { ArrowDown, Ticket } from 'lucide-react'
 import { about, heroCtas } from '../data/content'
 import { WauLogo } from '../components/ui/WauLogo'
 
+const imageBase = `${import.meta.env.BASE_URL}images/`
+const imageSizes = '(max-width: 700px) calc(100vw - 24px), 44vw'
+
 export function Hero() {
   return (
     <section id="top" className="editorial-hero">
@@ -28,7 +31,10 @@ export function Hero() {
         </div>
       </div>
       <figure className="hero-picture">
-        <img className="hero-photograph" src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1400&q=85" alt="Kuala Lumpur skyline and the Petronas Twin Towers at dusk" fetchPriority="high" />
+        <picture>
+          <source type="image/avif" srcSet={`${imageBase}kuala-lumpur-480.avif 480w, ${imageBase}kuala-lumpur-768.avif 768w, ${imageBase}kuala-lumpur-1440.avif 1440w`} sizes={imageSizes} />
+          <img className="hero-photograph" src={`${imageBase}kuala-lumpur-768.webp`} srcSet={`${imageBase}kuala-lumpur-480.webp 480w, ${imageBase}kuala-lumpur-768.webp 768w, ${imageBase}kuala-lumpur-1440.webp 1440w`} sizes={imageSizes} width="1440" height="1112" alt="Kuala Lumpur skyline and the Petronas Twin Towers at dusk" fetchPriority="high" decoding="async" />
+        </picture>
         <div className="hero-stamp" aria-label={`Rantau UK, established ${about.founded}`}><WauLogo className="h-9 w-9" /><span>Rantau UK<strong>Est. {about.founded}</strong></span></div>
       </figure>
     </section>
