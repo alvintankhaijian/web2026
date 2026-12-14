@@ -1,3 +1,4 @@
+import { AnimatedNumber } from '../components/ui/AnimatedNumber'
 import { ArrowRight, Ticket } from 'lucide-react'
 import { about, flagshipEvent } from '../data/content'
 
@@ -12,7 +13,7 @@ export function CommunityPreview() {
         </div>
       </div>
       <dl className="community-facts">
-        {about.key_facts.map(fact => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
+        {about.key_facts.map(fact => <div key={fact.label}><dt>{fact.label}</dt><dd><AnimatedNumber value={fact.value} /></dd></div>)}
       </dl>
       <article className="festival-preview">
         <div className="festival-story">

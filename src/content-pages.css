@@ -186,3 +186,4 @@ html.light-mode { --page-ink: #172738; --page-muted: #58616a; --page-paper: #f6f
 .involvement-stall p:last-child { font-size: 13px; color: var(--page-muted); line-height: 1.9; margin-top: 12px; max-width: 60ch; }
 .involvement-stall button { flex-shrink: 0; }
 @media (max-width: 700px) { .involvement-stall { align-items: start; flex-direction: column; padding: 26px; gap: 24px; } }
+.animated-number { display: inline-block; font-variant-numeric: tabular-nums; }
